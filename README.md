@@ -1,4 +1,4 @@
-<h1 align="left">Hey 👋 I am java Developer</h1>
+<h1 align="left">Hey 👋 I am Lalit Kushwha</h1>
 
 ###
 
